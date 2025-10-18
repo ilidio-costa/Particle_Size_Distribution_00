@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Project App="AIM" NavCamOverviewPath="NavCam Overview.tiff">
+  <FileFormatVersion>1</FileFormatVersion>
+  <Areas>
+    <Area Descriptor="Area 1" ResultPath="Area 1\Acquisitions" ResultType="Acquisitions">
+      <Geometry Type="Rectangle">
+        <Center>
+          <x>-0.0003013382416993419</x>
+          <y>0.0002141451174188466</y>
+        </Center>
+        <Size>
+          <Width>0.008045559058350115</Width>
+          <Height>0.006632150034585908</Height>
+        </Size>
+        <Rotation>0</Rotation>
+      </Geometry>
+    </Area>
+  </Areas>
+</Project>
